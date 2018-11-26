@@ -3,6 +3,8 @@
 
 ### [Business understanding](https://github.com/Achaad/data-mining-terrorism/wiki/Business-understanding)
 
+### [Data understanding](https://github.com/Achaad/data-mining-terrorism/wiki/Data-understanding)
+
 
 
 References:
