@@ -1,7 +1,7 @@
 # Introduction to Data Science Project on Global Terrorism Database [1]
 
 
-
+### [Business understanding](https://github.com/Achaad/data-mining-terrorism/wiki/Business-understanding)
 
 
 
