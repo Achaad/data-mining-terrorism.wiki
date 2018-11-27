@@ -1,3 +1,8 @@
+\* **Note** (estimated hours): If there are two assignees for the task, the estimated hours denotes the hours per person for the task.
+
+\** **Note** (task description): When the task involves identifying a correlation, then it includes performing the analysis for different time frames (e.g. for data from 1970-1997 and 1997 - 2017) separately. It also involves plotting and generating maps, if possible and analyzing, if the results are unbiased.
+
+
 | # | Task description** | Assignee(s) | Estimated hours*
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | GTD dataset cleaning | Anton | 2 |
