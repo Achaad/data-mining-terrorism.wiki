@@ -158,5 +158,24 @@ Data includes all the necessary information. It has more data than required so i
 Data for year 1993 is missing, however some simple county-level statistics is available at https://www.start.umd.edu/gtd/downloads/Codebook.pdf on pp. 63-64
 
 ## Exploring data
+* Total number of incidents is 181691
+* iyear - mean year of all incidents is 2002.64 and the median is 2009. This implies that half of all * the recorded incidents occurred after the year 2009.
+* imonth & iday - all values seem to be normal and indicate no errors
+* approxdate - total number of incidents which do not have a certain date of occurrence is 9239 and only 2244 incidents have unique values
+* extended - 8239 of all the incidents lasted longer than a day
+* country - incidents occurred in 205 unique countries
+* latitude and longitude - these values are known only for 177135 incidents. 
+* crit1 - only 2084 incidents do not satisfy the first criteria
+* crit2 - 1255 incidents do not satisfy second criteria
+* crit3 - 22590 incidents do not satisfy third criteria
+* crit1, crit2, crit3 - there are no incidents that satisfy none of these criteria
+* doubtterr - 13874 incidents occured before year 1997 and this information was not collected about them. Of the remaining ones 299001 incidents might not meet all the required criteria. Possibly that they are not acts of terrorism and should be avoided while analysing the whole data
+* multiple - this statistic was collected only after the year 1997.  25032 incidents are linked to other ones
+* success - only 20059 incidents out of all were unsuccessful
+* motive - statistics collected only after the year 1997. Only 50561 incidents have explicitly stated motives. Is some data missing?
+* nperps - If the amount of perpetrators is unknown the value of the field is -99. This statistic is known only for 28358 incidents. Is some data missing? The maximum value is 25000 which seems to be impossible. Is data incorrect? Cannot trust the mean without dealing with the outlier. There is an incident with the value -9 which also seems to be incorrect.
+* nperpcap - If the amount of captured perpetrators is unknown the value of the field is -99. As in the above there are incidents with the value -9 which seems to be incorrect. The highest number of captured perpetrators is 406 which should be researched as the amount is too high to be blindly trusted.
+* nkill - Statistics is available only for 171378 incidents. The highest amount of killed victims is 1570.
 
 ## Verifying data quality
+Not all the required data is present. Some statistics are collected only from the year 1993. For their analysis we should be looking only at these years and avoid examining the previous ones. In some fields there are outliers which should be removed. The incidents with these outliers should be examined closely to avoid considering some of the actual data for the outlier. Some of the data has the codes which has no meaning in the context of the field and they are probably errors (-9 instead of -99). Before the data analysis these values should be corrected. The data has many statistics which are unnecessary for our goals and as there are more than 180000 incidents recorded some of the research algorithms could incur a heavy load on the machine. We should truncate the data to avoid this problem.
