@@ -54,5 +54,14 @@ This project would hopefully benefit anyone who wishes to gain more insight into
 ## Data mining goals 
 
 ### Goals
+1. Visualise distribution of incidents in time
+2. Find different correlations inside the dataset
+3. Extract coordinates of the incidents
+4. Extract data about incidents that happened during some historical events
 
 ### Success Criteria
+We deem data mining successful if 
+1. We have managed to find at least 3 different correlations inside the dataset
+2. We have extracted coordinates of 90% of incidents
+3. We have managed to extract data describing 5 major historical events
+
