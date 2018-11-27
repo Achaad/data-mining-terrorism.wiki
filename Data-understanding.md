@@ -2,9 +2,9 @@
 
 ### Data Requirements
 
-Data should contain 
-Time range: 1970 - 2017
-Data formats: .csv
+* No direct requirements for the content as our goal is to explore the given data.
+* Time range: 1970 - 2017
+* Data formats: .csv
 
 ### Data availability
 
@@ -12,7 +12,17 @@ Data is available at https://www.kaggle.com/START-UMD/gtd and is provided by Nat
 
 ### Selection criteria
 
+From all the fields stated in section 2.2 we exclude the following:  INT_LOG, INT_IDEO, INT_MISC, INT_ANY, scite1, scite2, scite3. dbsource
+
 ## Data description
+
+Source: National Consortium for the Study of Terrorism and Responses to Terrorism (START). 
+
+Format: comma-separated .csv file
+
+Number of cases: 181691
+
+Number of fields: 125
 
 Features:
 * Case ranges:
@@ -178,4 +188,5 @@ Data for year 1993 is missing, however some simple county-level statistics is av
 * nkill - Statistics is available only for 171378 incidents. The highest amount of killed victims is 1570.
 
 ## Verifying data quality
-Not all the required data is present. Some statistics are collected only from the year 1993. For their analysis we should be looking only at these years and avoid examining the previous ones. In some fields there are outliers which should be removed. The incidents with these outliers should be examined closely to avoid considering some of the actual data for the outlier. Some of the data has the codes which has no meaning in the context of the field and they are probably errors (-9 instead of -99). Before the data analysis these values should be corrected. The data has many statistics which are unnecessary for our goals and as there are more than 180000 incidents recorded some of the research algorithms could incur a heavy load on the machine. We should truncate the data to avoid this problem.
+
+Not all the required data is present. A lot of statistics have not been collected for the year 1993. In addition, as data collection methods have improved in the 2010s, there is significantly more data for the last seven years, compared to the previous period. Because of this, we may need to perform separate analysis for different time periods. In some fields there are outliers which should be removed. The incidents with these outliers should be examined closely to avoid considering some of the actual data for the outlier. Some of the data has the codes which have no meaning in the context of the field and they are probably errors (-9 instead of -99). Before the data analysis these values should be corrected. The data has many statistics which are unnecessary for our goals and as there are more than 180000 incidents recorded some of the research algorithms could incur a heavy load on the machine. We should truncate the data to avoid this problem.
