@@ -9,7 +9,7 @@ It is a large dataset, containing over 180,000 records with more than 120 featur
 
 1. Identify important patterns in the data.
 2. Visualize the extracted historical and geographical information.
-3. Link the top 3 most interesting patterns to historical background.
+3. Link the top 5 most interesting patterns to historical background.
 
 ### Success criteria
 Our project is not meant to benefit a business and holds only informative value to anyone interested in the results. Therefore, our success criteria are more connected to the knowledge gained from this project. 
@@ -30,13 +30,17 @@ We deem the project successful if
 ### Requirements, assumptions, and constraints
 
 The data is publicly available for non-commercial use, therefore it does not place any legal or security constraints on our work. 
-The schedule for completion and acceptance criteria are presented in sections… 
+We consider the requirements for acceptable finished work the business success criteria.
+
 
 ### Risks and contingencies
 
 1. Risk: Running an algorithm on a PC takes more than 5 hours.
-Solution: We use HPC to run our script. Most of the essential and necessary Python libraries are available to use in HPC and we can download any missing ones.
-2. Risk: 
+* Solution: We use HPC to run our script. Most of the essential and necessary Python libraries are available to use in HPC and we can download any missing ones.
+2. Risk: The analysis is biased due to the fact (1) that the 1993 data is partial, and (2) that the data collection processes in different phases affected the number of terrorist acts per year. The first year of data collected under the new process, 2012, represents a dramatic increase in the total number of worldwide terrorist attacks over 2011. Although this increase likely reflects recent patterns of terrorism, it is also partly a result of the improved efficiency of the data collection process. 
+* Solution: We exclude the 1993 data from a part of the analysis and do a separate analysis for years that fall under different phases of the data collection process to avoid any bias.
+3. Risk: Some of the data was not collected before the year 1997.
+* Solution: We analyse features present only in the data after the year 1997 separately form the data before this year.
 
 ### Terminology
 
